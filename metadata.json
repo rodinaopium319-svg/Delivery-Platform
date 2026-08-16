@@ -1,0 +1,6 @@
+{
+  "name": "منصة التوصيل",
+  "description": "منصة توصيل احترافية متكاملة متعددة الأدوار (عميل، متجر، طيار، إدارة) مع تتبع مباشر وإدارة ذكية للطلبات",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
